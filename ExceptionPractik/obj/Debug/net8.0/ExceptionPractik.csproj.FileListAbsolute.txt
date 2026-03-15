@@ -1,0 +1,14 @@
+D:\C#\Developer_priloj\Exception_Practik\ExceptionPractik\ExceptionPractik\bin\Debug\net8.0\ExceptionPractik.exe
+D:\C#\Developer_priloj\Exception_Practik\ExceptionPractik\ExceptionPractik\bin\Debug\net8.0\ExceptionPractik.deps.json
+D:\C#\Developer_priloj\Exception_Practik\ExceptionPractik\ExceptionPractik\bin\Debug\net8.0\ExceptionPractik.runtimeconfig.json
+D:\C#\Developer_priloj\Exception_Practik\ExceptionPractik\ExceptionPractik\bin\Debug\net8.0\ExceptionPractik.dll
+D:\C#\Developer_priloj\Exception_Practik\ExceptionPractik\ExceptionPractik\bin\Debug\net8.0\ExceptionPractik.pdb
+D:\C#\Developer_priloj\Exception_Practik\ExceptionPractik\ExceptionPractik\obj\Debug\net8.0\ExceptionPractik.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\Developer_priloj\Exception_Practik\ExceptionPractik\ExceptionPractik\obj\Debug\net8.0\ExceptionPractik.AssemblyInfoInputs.cache
+D:\C#\Developer_priloj\Exception_Practik\ExceptionPractik\ExceptionPractik\obj\Debug\net8.0\ExceptionPractik.AssemblyInfo.cs
+D:\C#\Developer_priloj\Exception_Practik\ExceptionPractik\ExceptionPractik\obj\Debug\net8.0\ExceptionPractik.csproj.CoreCompileInputs.cache
+D:\C#\Developer_priloj\Exception_Practik\ExceptionPractik\ExceptionPractik\obj\Debug\net8.0\ExceptionPractik.dll
+D:\C#\Developer_priloj\Exception_Practik\ExceptionPractik\ExceptionPractik\obj\Debug\net8.0\refint\ExceptionPractik.dll
+D:\C#\Developer_priloj\Exception_Practik\ExceptionPractik\ExceptionPractik\obj\Debug\net8.0\ExceptionPractik.pdb
+D:\C#\Developer_priloj\Exception_Practik\ExceptionPractik\ExceptionPractik\obj\Debug\net8.0\ExceptionPractik.genruntimeconfig.cache
+D:\C#\Developer_priloj\Exception_Practik\ExceptionPractik\ExceptionPractik\obj\Debug\net8.0\ref\ExceptionPractik.dll
